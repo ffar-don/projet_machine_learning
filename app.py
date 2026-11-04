@@ -41,7 +41,7 @@ df, t_enfants, t_gestantes = charger_tables()
 metriques = json.loads(CHEMIN_METRIQUES.read_text(encoding="utf-8"))
 
 # ------------------------------------------------------------------ en-tête
-st.title("🦟 Paludisme chez les personnes vulnérables")
+st.title("🦟 ESTIMATION DU RISQUE DE DECES CHEZ LES ENFANTS ATTEINTS DE PALUDISME")
 st.caption("Projet de Machine Learning - M2 Informatique, UNZ - Groupe 1 · "
            "Enfants de moins de 5 ans (modèle) · Femmes enceintes (analyse descriptive)")
 st.warning("**Outil pédagogique.** Il a été construit à partir de tableaux publiés dans des thèses "
