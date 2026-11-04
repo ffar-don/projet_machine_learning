@@ -1,0 +1,71 @@
+﻿variable,libelle,modalite,deces,vivants,total,letalite_pct,source
+sexe,Sexe,Masculin,93,158,251,37.05,Tableau III
+sexe,Sexe,Féminin,102,127,229,44.54,Tableau III
+taille_famille,Taille de la famille,< 3 membres,43,81,124,34.68,Tableau III
+taille_famille,Taille de la famille,3 à 5 membres,111,143,254,43.7,Tableau III
+taille_famille,Taille de la famille,> 5 membres,41,61,102,40.2,Tableau III
+zone,Zone de provenance,Urbaine,113,232,345,32.75,Tableau III
+zone,Zone de provenance,Rurale,82,53,135,60.74,Tableau III
+instruction_mere,Instruction de la mère,Universitaire,7,35,42,16.67,Tableau III
+instruction_mere,Instruction de la mère,Secondaire,8,69,77,10.39,Tableau III
+instruction_mere,Instruction de la mère,Primaire,33,41,74,44.59,Tableau III
+instruction_mere,Instruction de la mère,Analphabète,147,140,287,51.22,Tableau III
+instruction_pere,Instruction du père,Universitaire,12,76,88,13.64,Tableau III
+instruction_pere,Instruction du père,Secondaire,19,44,63,30.16,Tableau III
+instruction_pere,Instruction du père,Primaire,28,53,81,34.57,Tableau III
+instruction_pere,Instruction du père,Analphabète,136,112,248,54.84,Tableau III
+distance_chup,Distance domicile - CHUP-CDG,Proche,85,222,307,27.69,Tableau III
+distance_chup,Distance domicile - CHUP-CDG,Loin,76,32,108,70.37,Tableau III
+distance_chup,Distance domicile - CHUP-CDG,Très loin,34,31,65,52.31,Tableau III
+richesse,Niveau de richesse du ménage,Moyen,47,146,193,24.35,Tableau III
+richesse,Niveau de richesse du ménage,Riche,1,2,3,33.33,Tableau III
+richesse,Niveau de richesse du ménage,Pauvre,147,137,284,51.76,Tableau III
+malnutrition,Malnutrition,Normal,129,236,365,35.34,Tableau IV
+malnutrition,Malnutrition,Modérée,23,15,38,60.53,Tableau IV
+malnutrition,Malnutrition,Sévère,43,34,77,55.84,Tableau IV
+temperature,Température à l'admission,Normale,13,11,24,54.17,Tableau IV
+temperature,Température à l'admission,Antécédent de fièvre,45,160,205,21.95,Tableau IV
+temperature,Température à l'admission,Fièvre > 38 °C,137,114,251,54.58,Tableau IV
+anemie_clinique,Anémie clinique (pâleur),Normale,32,100,132,24.24,Tableau IV
+anemie_clinique,Anémie clinique (pâleur),Pâleur modérée,76,136,212,35.85,Tableau IV
+anemie_clinique,Anémie clinique (pâleur),Pâleur sévère,87,49,136,63.97,Tableau IV
+ictere,Ictère,Absent,131,220,351,37.32,Tableau IV
+ictere,Ictère,Sub-ictère,33,28,61,54.1,Tableau IV
+ictere,Ictère,Ictère franc,31,37,68,45.59,Tableau IV
+coma,Coma,Non,86,254,340,25.29,Tableau IV
+coma,Coma,Oui,109,31,140,77.86,Tableau IV
+convulsion,Convulsions,Non,87,219,306,28.43,Tableau IV
+convulsion,Convulsions,Oui,108,66,174,62.07,Tableau IV
+lethargie,Léthargie,Non,42,96,138,30.43,Tableau IV
+lethargie,Léthargie,Oui,153,189,342,44.74,Tableau IV
+vomissement,Vomissements,Non,66,158,224,29.46,Tableau IV
+vomissement,Vomissements,Oui,129,127,256,50.39,Tableau IV
+prostration,Prostration,Non,19,102,121,15.7,Tableau IV
+prostration,Prostration,Oui,176,183,359,49.03,Tableau IV
+choc,Choc / collapsus cardiovasculaire,Non,65,200,265,24.53,Tableau IV
+choc,Choc / collapsus cardiovasculaire,Oui,130,85,215,60.47,Tableau IV
+oap,Œdème aigu du poumon (OAP),Non,167,274,441,37.87,Tableau IV
+oap,Œdème aigu du poumon (OAP),Oui,28,11,39,71.79,Tableau IV
+detresse_respiratoire,Détresse respiratoire,Non,48,197,245,19.59,Tableau IV
+detresse_respiratoire,Détresse respiratoire,Oui,147,88,235,62.55,Tableau IV
+hemoglobine,Taux d'hémoglobine,Normal,18,49,67,26.87,Tableau V
+hemoglobine,Taux d'hémoglobine,Anémie légère,30,27,57,52.63,Tableau V
+hemoglobine,Taux d'hémoglobine,Anémie modérée,60,109,169,35.5,Tableau V
+hemoglobine,Taux d'hémoglobine,Anémie sévère,87,100,187,46.52,Tableau V
+acidose,Acidose métabolique,Non,92,237,329,27.96,Tableau V
+acidose,Acidose métabolique,Oui,103,48,151,68.21,Tableau V
+parasitemie,Parasitémie,Basse,93,175,268,34.7,Tableau V
+parasitemie,Parasitémie,Hyperparasitémie,102,110,212,48.11,Tableau V
+glycemie,Glycémie,Normale,45,154,199,22.61,Tableau V
+glycemie,Glycémie,Hypoglycémie,122,118,240,50.83,Tableau V
+glycemie,Glycémie,Hyperglycémie,28,13,41,68.29,Tableau V
+hemoglobinurie,Hémoglobinurie,Non,140,268,408,34.31,Tableau V
+hemoglobinurie,Hémoglobinurie,Oui,55,17,72,76.39,Tableau V
+insuffisance_renale,Insuffisance rénale,Non,117,249,366,31.97,Tableau V
+insuffisance_renale,Insuffisance rénale,Oui,78,36,114,68.42,Tableau V
+atcd_cps,Antécédent de chimioprévention (CPS),Non,34,58,92,36.96,Tableau VI
+atcd_cps,Antécédent de chimioprévention (CPS),Oui,161,227,388,41.49,Tableau VI
+indication_transfusion,Indication de transfusion,Non,100,184,284,35.21,Tableau VI
+indication_transfusion,Indication de transfusion,Oui,95,101,196,48.47,Tableau VI
+transfusion,Transfusion réalisée,Non transfusé,172,186,358,48.04,Tableau VI
+transfusion,Transfusion réalisée,Transfusé,23,99,122,18.85,Tableau VI

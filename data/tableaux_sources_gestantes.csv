@@ -1,0 +1,61 @@
+﻿groupe,variable,modalite,effectif,base_n,source,pourcentage
+Diagnostic,Forme clinique,Paludisme simple,60,100,Résultats 5.3.4,60.0
+Diagnostic,Forme clinique,Paludisme grave,40,100,Résultats 5.3.4,40.0
+Diagnostic,Test positif,Goutte épaisse positive,56,100,Résultats 5.3.4,56.0
+Diagnostic,Test positif,TDR positif,44,100,Résultats 5.3.4,44.0
+Profession,Profession,Femmes au foyer,54,100,Tableau I,54.0
+Profession,Profession,Commerçantes,17,100,Tableau I,17.0
+Profession,Profession,Élèves / étudiantes,12,100,Tableau I,12.0
+Profession,Profession,Fonctionnaires,9,100,Tableau I,9.0
+Profession,Profession,Couturières,6,100,Tableau I,6.0
+Profession,Profession,Sans profession,2,100,Tableau I,2.0
+Résidence,Résidence,Ouagadougou,70,100,Résultats 5.2.4,70.0
+Résidence,Résidence,Hors Ouagadougou,30,100,Résultats 5.2.4,30.0
+Instruction,Niveau d'instruction,Non scolarisées,48,100,Tableau III,48.0
+Instruction,Niveau d'instruction,Primaire,18,100,Tableau III,18.0
+Instruction,Niveau d'instruction,Secondaire,27,100,Tableau III,27.0
+Instruction,Niveau d'instruction,Supérieur,7,100,Tableau III,7.0
+Parité,Parité,Nullipare,47,100,Tableau IV,47.0
+Parité,Parité,Primipare,26,100,Tableau IV,26.0
+Parité,Parité,Paucipare,15,100,Tableau IV,15.0
+Parité,Parité,Multipare,9,100,Tableau IV,9.0
+Parité,Parité,Grande multipare,3,100,Tableau IV,3.0
+Prévention,Au moins 1 CPN,Oui,77,100,Tableau V,77.0
+Prévention,Au moins 1 CPN,Non,23,100,Tableau V,23.0
+Prévention,Vaccin antitétanique (VAT),Oui,75,100,Tableau V,75.0
+Prévention,Vaccin antitétanique (VAT),Non,25,100,Tableau V,25.0
+Prévention,Sulfadoxine-pyriméthamine (TPI),Oui,66,100,Tableau V,66.0
+Prévention,Sulfadoxine-pyriméthamine (TPI),Non,34,100,Tableau V,34.0
+Prévention,Moustiquaire imprégnée (MILDA),Oui,43,100,Tableau V,43.0
+Prévention,Moustiquaire imprégnée (MILDA),Non,57,100,Tableau V,57.0
+Grossesse,Trimestre du diagnostic,1er trimestre,8,100,Tableau VII,8.0
+Grossesse,Trimestre du diagnostic,2e trimestre,20,100,Tableau VII,20.0
+Grossesse,Trimestre du diagnostic,3e trimestre,72,100,Tableau VII,72.0
+Saison,Mois du diagnostic,Juillet,18,100,Tableau VIII,18.0
+Saison,Mois du diagnostic,Août,29,100,Tableau VIII,29.0
+Saison,Mois du diagnostic,Septembre,22,100,Tableau VIII,22.0
+Saison,Mois du diagnostic,Octobre,11,100,Tableau VIII,11.0
+Saison,Mois du diagnostic,Novembre,12,100,Tableau VIII,12.0
+Saison,Mois du diagnostic,Décembre,8,100,Tableau VIII,8.0
+Pronostic,Anémie (Hb),Légère [10-11[ g/dl,17,100,Tableau XIII,17.0
+Pronostic,Anémie (Hb),Modérée [7-10[ g/dl,32,100,Tableau XIII,32.0
+Pronostic,Anémie (Hb),Sévère < 7 g/dl,27,100,Tableau XIII,27.0
+Pronostic,Anémie (Hb),Pas d'anémie,24,100,Tableau XIII (déduit : 100 - 76),24.0
+Pronostic,Évolution maternelle,Favorable,98,100,Résultats 5.4.4,98.0
+Pronostic,Évolution maternelle,Décès maternel,2,100,Résultats 5.4.5,2.0
+Pronostic fœtal,Issue de la grossesse,Sans complication,44,104,Tableau XIV,42.31
+Pronostic fœtal,Issue de la grossesse,Accouchement prématuré,19,104,Tableau XIV,18.27
+Pronostic fœtal,Issue de la grossesse,Faible poids de naissance,13,104,Tableau XIV,12.5
+Pronostic fœtal,Issue de la grossesse,Avortement,7,104,Tableau XIV,6.73
+Pronostic fœtal,Issue de la grossesse,Mort fœtale in utero,6,104,Tableau XIV,5.77
+Pronostic fœtal,Issue de la grossesse,RPM,5,104,Tableau XIV,4.81
+Pronostic fœtal,Issue de la grossesse,Souffrance fœtale aiguë,4,104,Tableau XIV,3.85
+Pronostic fœtal,Issue de la grossesse,Mort fœtale (autre),2,104,Tableau XIV,1.92
+Signes de gravité (n=40),Signes de gravité,Pâleur conjonctivale sévère,22,40,Tableau X,55.0
+Signes de gravité (n=40),Signes de gravité,Anémie sévère,27,40,"Tableau X (la thèse indique 35,5 % : incohérent avec n=40)",67.5
+Signes de gravité (n=40),Signes de gravité,État de choc,5,40,Tableau X,12.5
+Signes de gravité (n=40),Signes de gravité,Trouble de conscience,5,40,Tableau X,12.5
+Signes de gravité (n=40),Signes de gravité,Tachycardie / dyspnée,4,40,Tableau X,10.0
+Signes de gravité (n=40),Signes de gravité,Ictère,3,40,Tableau X,7.5
+Signes de gravité (n=40),Signes de gravité,Convulsions répétées,1,40,Tableau X,2.5
+Signes de gravité (n=40),Signes de gravité,Insuffisance rénale fonctionnelle,1,40,Tableau X,2.5

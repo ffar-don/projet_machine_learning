@@ -1,0 +1,32 @@
+﻿variable;libelle;type;modalites;role;source
+id_enfant;Identifiant (fictif);identifiant;E001 ... E480;non utilisée;-
+deces;Décès (1) / survie (0);binaire;"0 = vivant ; 1 = décédé";CIBLE;Tableaux III-VI
+age_mois;Âge en mois;numérique;1 à 59 (reconstitué à partir de médiane/quartiles);explicative;Tableau III
+sexe;Sexe;catégorielle;Masculin | Féminin;explicative;Tableau III
+taille_famille;Taille de la famille;catégorielle;< 3 membres | 3 à 5 membres | > 5 membres;explicative;Tableau III
+zone;Zone de provenance;catégorielle;Urbaine | Rurale;explicative;Tableau III
+instruction_mere;Instruction de la mère;catégorielle;Universitaire | Secondaire | Primaire | Analphabète;explicative;Tableau III
+instruction_pere;Instruction du père;catégorielle;Universitaire | Secondaire | Primaire | Analphabète;explicative;Tableau III
+distance_chup;Distance domicile - CHUP-CDG;catégorielle;Proche | Loin | Très loin;explicative;Tableau III
+richesse;Niveau de richesse du ménage;catégorielle;Moyen | Riche | Pauvre;explicative;Tableau III
+malnutrition;Malnutrition;catégorielle;Normal | Modérée | Sévère;explicative;Tableau IV
+temperature;Température à l'admission;catégorielle;Normale | Antécédent de fièvre | Fièvre > 38 °C;explicative;Tableau IV
+anemie_clinique;Anémie clinique (pâleur);catégorielle;Normale | Pâleur modérée | Pâleur sévère;explicative;Tableau IV
+ictere;Ictère;catégorielle;Absent | Sub-ictère | Ictère franc;explicative;Tableau IV
+coma;Coma;catégorielle;Non | Oui;explicative;Tableau IV
+convulsion;Convulsions;catégorielle;Non | Oui;explicative;Tableau IV
+lethargie;Léthargie;catégorielle;Non | Oui;explicative;Tableau IV
+vomissement;Vomissements;catégorielle;Non | Oui;explicative;Tableau IV
+prostration;Prostration;catégorielle;Non | Oui;explicative;Tableau IV
+choc;Choc / collapsus cardiovasculaire;catégorielle;Non | Oui;explicative;Tableau IV
+oap;Œdème aigu du poumon (OAP);catégorielle;Non | Oui;explicative;Tableau IV
+detresse_respiratoire;Détresse respiratoire;catégorielle;Non | Oui;explicative;Tableau IV
+hemoglobine;Taux d'hémoglobine;catégorielle;Normal | Anémie légère | Anémie modérée | Anémie sévère;explicative;Tableau V
+acidose;Acidose métabolique;catégorielle;Non | Oui;explicative;Tableau V
+parasitemie;Parasitémie;catégorielle;Basse | Hyperparasitémie;explicative;Tableau V
+glycemie;Glycémie;catégorielle;Normale | Hypoglycémie | Hyperglycémie;explicative;Tableau V
+hemoglobinurie;Hémoglobinurie;catégorielle;Non | Oui;explicative;Tableau V
+insuffisance_renale;Insuffisance rénale;catégorielle;Non | Oui;explicative;Tableau V
+atcd_cps;Antécédent de chimioprévention (CPS);catégorielle;Non | Oui;explicative;Tableau VI
+indication_transfusion;Indication de transfusion;catégorielle;Non | Oui;exclue du modèle (variable de traitement);Tableau VI
+transfusion;Transfusion réalisée;catégorielle;Non transfusé | Transfusé;exclue du modèle (variable de traitement);Tableau VI
